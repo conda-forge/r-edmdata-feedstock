@@ -3,7 +3,7 @@
 
 package:
   name: r-edmdata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5c3bfdb78e216653acf55ac94537e0468f02bb03b739c3b34679a9e2464501a1
 
 build:
-  number: 1
+  number: 2
   noarch: generic
 
   rpaths:
